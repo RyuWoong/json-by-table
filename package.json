@@ -1,0 +1,52 @@
+{
+	"name": "json-by-table",
+	"displayName": "JSON By Table",
+	"description": "Visualize JSON data in a table format",
+	"publisher": "ryuwoong",
+	"repository": "https://github.com/ryuwoong/json-by-table",
+	"private": true,
+	"version": "1.0.0",
+	"type": "module",
+	"engines": {
+		"vscode": "^1.105.1"
+	},
+	"categories": [
+		"Visualization"
+	],
+	"main": "./out/extension.js",
+	"activationEvents": [
+		"onCommand:json-by-table.start"
+	],
+	"contributes": {
+		"commands": [
+			{
+				"command": "json-by-table.start",
+				"title": "Open JSON Table"
+			}
+		]
+	},
+	"scripts": {
+		"dev": "vite",
+		"build": "tsc && vite build",
+		"compile-extension": "tsc -p tsconfig.extension.json",
+		"watch-extension": "tsc -watch -p tsconfig.extension.json",
+		"preview": "vite preview",
+		"package": "vsce package"
+	},
+	"dependencies": {
+		"@monaco-editor/react": "^4.6.0",
+		"prettier": "^3.3.3",
+		"react": "^18.3.1",
+		"react-dom": "^18.3.1",
+		"reactflow": "^11.11.4"
+	},
+	"devDependencies": {
+		"@types/react": "^18.3.12",
+		"@types/react-dom": "^18.3.1",
+		"@types/vscode": "^1.105.1",
+		"@vitejs/plugin-react": "^4.3.4",
+		"@vscode/vsce": "^3.7.1",
+		"typescript": "^5.7.2",
+		"vite": "^6.0.3"
+	}
+}
